@@ -146,32 +146,28 @@ body {
   background-image: url('../assets/images/thumbnails/john_froy.webp');
 }
 
-#museo > .container > .projects > #legal_growth > .thumbnail {
-  background-image: url('../assets/images/thumbnails/legal_growth.webp');
+#museo > .container > .projects > #affiliate_world_conferences > .thumbnail {
+  background-image: url('../assets/images/thumbnails/affiliate_world_conferences.webp');
 }
 
-#museo > .container > .projects > #sr_gate_pass > .thumbnail {
-  background-image: url('../assets/images/thumbnails/sr_gate_pass.webp');
+#museo > .container > .projects > #adwai > .thumbnail {
+  background-image: url('../assets/images/thumbnails/adwai.webp');
 }
 
-#museo > .container > .projects > #ladderwise > .thumbnail {
-  background-image: url('../assets/images/thumbnails/ladderwise.webp');
-}
-
-#museo > .container > .projects > #sr_gate_pass > .thumbnail {
-  background-image: url('../assets/images/thumbnails/sr_gate_pass.webp');
+#museo > .container > .projects > #awc_networking_app > .thumbnail {
+  background-image: url('../assets/images/thumbnails/awc_networking_app.webp');
 }
 
 #museo > .container > .projects > #tribbo > .thumbnail {
   background-image: url('../assets/images/thumbnails/tribbo.webp');
 }
 
-#museo > .container > .projects > #bulsu_pmes > .thumbnail {
-  background-image: url('../assets/images/thumbnails/bulsu_pmes.webp');
+#museo > .container > .projects > #ad_world_prime > .thumbnail {
+  background-image: url('../assets/images/thumbnails/ad_world_prime.webp');
 }
 
-#museo > .container > .projects > #agartha > .thumbnail {
-  background-image: url('../assets/images/thumbnails/agartha.webp');
+#museo > .container > .projects > #sr_gate_pass > .thumbnail {
+  background-image: url('../assets/images/thumbnails/sr_gate_pass.webp');
 }
 
 /* Interactions */
@@ -747,7 +743,7 @@ body {
     height: 450px;
   }
 
-  #museo > .container > .projects > #legal_growth > .thumbnail,
+  #museo > .container > .projects > #affiliate_world_conferences > .thumbnail,
   #museo > .container > .projects > #tribbo > .thumbnail {
     background-size: contain;
   }
