@@ -542,11 +542,11 @@ header nav > ul > li > button > .prefix .icon {
 
   #speaker_announcement_ads > .container {
     gap: 80px;
-    padding: 80px 200px;
+    padding: 80px 100px;
   }
 
   #speaker_announcement_ads > .container > h2 {
-    width: 500px;
+    width: fit-content;
     font-size: 40px;
   }
 
