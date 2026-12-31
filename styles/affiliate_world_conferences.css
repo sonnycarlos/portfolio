@@ -449,6 +449,36 @@ header nav > ul > li > button > .prefix .icon {
   gap: 20px;
 }
 
+/* Floor Plan Map */
+
+#floor_plan_map > .container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 24px;
+}
+
+#floor_plan_map > .container > .header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#floor_plan_map > .container > .header > * {
+  text-align: center;
+}
+
+#floor_plan_map > .container > .header > h2 {
+  font-size: 24px;
+}
+
+#floor_plan_map > .container > .header > p {
+  font-size: 14px;
+}
+
 /* Conclusion */
 
 #conclusion > .container  {
@@ -483,6 +513,10 @@ header nav > ul > li > button > .prefix .icon {
 
 #conclusion > .container > .header > p > a {
   text-decoration: underline;
+}
+
+#conclusion > .container > img {
+  width: 100%;
 }
 
 #conclusion > .container > .btn > .suffix {
@@ -762,6 +796,21 @@ header nav > ul > li > button > .prefix .icon {
     gap: 24px;
   }
 
+  /* Floor Plan Map */
+
+  #floor_plan_map > .container {
+    gap: 64px;
+    padding: 64px;
+  }
+
+  #floor_plan_map > .container > .header > h2 {
+    font-size: 32px;
+  }
+
+  #floor_plan_map > .container > .header > p {
+    font-size: 16px;
+  }
+
   /* Conclusion */
 
   #conclusion > .container {
@@ -775,6 +824,10 @@ header nav > ul > li > button > .prefix .icon {
 
   #conclusion > .container > .header > h2 {
     font-size: 40px;
+  }
+
+  #conclusion > .container > img {
+    width: 650px;
   }
 }
 
@@ -1049,6 +1102,30 @@ header nav > ul > li > button > .prefix .icon {
   #i_am_attending_meet_me_at_creatives > .container > .images > div > img {
     width: 480px;
     height: 600px;
+  }
+
+  /* Floor Plan Map */
+
+  #floor_plan_map > .container {
+    gap: 100px;
+    padding: 100px;
+  }
+
+  #floor_plan_map > .container > .header {
+    gap: 24px;
+  }
+
+  #floor_plan_map > .container > .header > h2 {
+    font-size: 32px;
+  }
+
+  #floor_plan_map > .container > .header > p {
+    width: 500px;
+    font-size: 16px;
+  }
+
+  #floor_plan_map > .container > img {
+    width: 950px;
   }
 }
 
